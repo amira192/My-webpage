@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #52099b;
+  color: white;
+  padding: 1em 0;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background-color: #7f868a;
+}
+
+nav a {
+  color: white;
+  padding: 1em;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background-color: #666;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 2em;
+  max-width: 800px;
+  margin: auto;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form input, form textarea {
+  margin-bottom: 1em;
+  padding: 0.8em;
+  font-size: 1em;
+}
+
+form button {
+  padding: 0.8em;
+  font-size: 1em;
+  background-color: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #555;
+}
+
+@media (min-width: 600px) {
+  .container {
+    flex-direction: row;
+    gap: 2em;
+  }
+
+  .container > * {
+    flex: 1;
+  }
+}
